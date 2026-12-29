@@ -102,8 +102,8 @@ A suíte grava um relatório JSON em `evals/reports/latest.json` com `generated_
 
 O workflow [.github/workflows/quality-gate.yml](.github/workflows/quality-gate.yml) sobe a stack limpa via Docker Compose e executa `python3 evals/gate.py` em todo `push` e `pull_request`:
 
-- **Execução aprovada na `main`:** _será preenchido após push na `main`_
-- **Execução reprovada (PR revertendo correção de incidente):** _será preenchido após abertura do PR de regressão controlada_
+- **Execução aprovada na `main`:** https://github.com/viniciusoliverrs/desafio-arquitetura-era-ia-2/actions/runs/52413677740
+- **Execução reprovada (regressão proposital do INC-01 na branch `test/revert-inc01-regression`, revertendo o isolamento por `tenant_id` no cache):** https://github.com/viniciusoliverrs/desafio-arquitetura-era-ia-2/actions/runs/52414054141
 
 ## Mapa de decisões
 
